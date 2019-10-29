@@ -8,7 +8,7 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
+# Support
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -17,16 +17,15 @@
 | reward_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-
-| Categories    |           |                       |
-|---------------|-----------|-----------------------|
+# Categories 
 | Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | category_name | string    | not null, indexed     |
 
-| Projects      |           |                                |
-|---------------|-----------|--------------------------------|
+# Projects 
 | Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | title         | string    | not null, indexed, unique      |
 | sub_title     | string    | not null                       |
@@ -47,9 +46,9 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-| Rewards     |           |                                |
-|-------------|-----------|--------------------------------|
+# Rewards
 | Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | amount      | integer   | not null                       |
 | title       | string    | not null                       |
