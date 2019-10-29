@@ -1,5 +1,4 @@
 {
-
   entities: {
     projects: {
       1: {
@@ -49,25 +48,22 @@
       categories: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        category_name: "Arts",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        category_name: "Comics & Illustration",
       },
       3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        id: 2,
+        category_name: "Design & Tech",
       }
     },
     rewards: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        amount: ,
+        project_id: 11,
       },
       2: {
         id: 2,
@@ -86,7 +82,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    pledgeForm: ["Pledge amount must be greater than zero."],
+    projectForm: ["A name is required for your project."],
   },
   session: { currentUserId: 25 }
 }
