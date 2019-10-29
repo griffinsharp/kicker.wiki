@@ -1,22 +1,22 @@
-# Users      
+# `Users`      
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-# Support
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+# `Support`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| backer_id   | integer   | not null, indexed, foreign key |
-| project_id  | integer   | not null, indexed, foreign key |
-| reward_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `backer_id`   | integer   | not null, indexed, foreign key |
+| `project_id`  | integer   | not null, indexed, foreign key |
+| `reward_id`   | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 # Categories 
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
