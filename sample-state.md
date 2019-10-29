@@ -68,13 +68,13 @@
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        amount: ,
+        project_id: 11,
       },
       3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        id: 1,
+        amount: ,
+        project_id: 11,,
       },
     }
   },
