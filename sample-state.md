@@ -1,7 +1,7 @@
 
 {
 
-  entities: {
+ entities: {
     projects: {
       1: {
         id: 1,
