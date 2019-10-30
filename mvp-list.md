@@ -6,18 +6,17 @@
 * Users can't use certain features without logging in (creating & backing projects)
 ### 3. Projects
 * Logged in users can create projects
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+* Projects have a summary with a pledge goal, amount of backers, and days left 
+* Project info is organized into tabs, including campaign and FAQ
+* Logged in project creators can edit existing projects 
 ### 4. Backing Projects & Rewards
-* Users can back projects
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+* Logged in users can back multiple projects
+* Users can select from multiple tiers and pledge amounts
+* Contributing to a project updates the total pledged amount 
 ### 5. Search
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+* Functional search by project name and category 
 ### 6. Categories & Discover Feature 
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+* Projects able to be viewed by category feature
+* Each category accessible via navigation bar that links to its associated projects 
+* Discover feature allows for additional sorting by staff picks, close to funding goal, location, etc. 
 ### 7. A production README
