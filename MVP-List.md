@@ -6,9 +6,9 @@
 * Users can't use certain features without logging in (creating & backing projects)
 ### 3. Projects
 * Logged in users can create projects
+* Logged in project creators can edit existing projects 
 * Projects have a summary consisting of a pledge goal, amount of backers, and days left 
 * Project info is organized into tabs, including campaign and FAQ
-* Logged in project creators can edit existing projects 
 ### 4. Backing Projects & Rewards
 * Logged in users can back multiple projects
 * Users can select from multiple tiers and pledge amounts
