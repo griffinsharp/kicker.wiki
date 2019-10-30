@@ -18,7 +18,6 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `backer_id`   | integer   | not null, indexed, foreign key |
-| `project_id`  | integer   | not null, indexed, foreign key |
 | `reward_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
