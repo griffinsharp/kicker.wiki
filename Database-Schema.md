@@ -12,6 +12,8 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many :projects (created by user)
+* has_many :backed_projects (pledged by user)
 
 # `Support`
 | Column Name | Data Type | Details                        |
@@ -21,6 +23,8 @@
 | `reward_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+* belongs_to :backer (user)
+* belongs_to :reward
 # `Categories` 
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
