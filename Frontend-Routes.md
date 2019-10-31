@@ -36,4 +36,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProjectIndex` (Project Index Page for Search Result)
     * `ProjectIndexItem`
 * `/profile/:userId`
-  * `User Show` (User Profile Page)
+  * `User Show` (User Profile Show Page)
+* `/profile/:userId/edit`
+  * `User Edit` (User Profile Edit Page)
