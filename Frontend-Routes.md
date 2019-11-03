@@ -42,7 +42,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 ### Pledge
 * `/projects/:projectId/pledge` 
   * `PledgeFormContainer`
-  * `PledgeForm` (New Pledge Page for Specific Project)
+    * `PledgeForm` (New Pledge Page for Specific Project)
 
 ### Category 
 * `/category/:category_name`
