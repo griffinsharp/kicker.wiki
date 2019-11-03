@@ -5,23 +5,27 @@
       1: {
         id: 1,
         title: "Phonocut: Home Vinyl Recorder",
+        sub_title: "Oldies Made New",
         total_pledged: 32342,
+        goal_amount: 125000,
+        num_backers: 120,
+        days_left: 6,
+        loved: true,
+        location: "Newport Beach, CA",
+        campaign: "The Ladder is a completely new take on escape rooms: a 90-minute, fully replayable and 
+         choice-driven immersive narrative experience. Your group will collectively take on the role of a new 
+         employee at Nutricorp, a vitamin company with a dark secret to hide. The game tracks your 50-year 
+         career climbing the corporate ladder—starting in 1949 and ending in 1999—as you progress from the 
+         windowless mailroom in the basement to that coveted corner office. It’s How to Succeed in Business 
+         Without Really Trying meets American Psycho.",
+        about: Hatch Escapes was founded by childhood friends Terry Rolapp and Tommy Wallach, who met at a 
+         summer program for writing musical theater. Terry Rolapp spent the aughts in New York City racking up 
+         degrees and passing time as a playwright, a composer, a graphic artist, a high school teacher, and a 
+         professor of art criticism at NYU. ,
+        user_id: ,
         category_id: 7,
         creatorId: 13,
       },
-      2: {
-        id: 2,
-        title: "STUDIO KILLERS 404",
-        total_pledged: 123231,
-        category_id: 4,
-        creatorId: 67,
-      },
-      3: {
-        title: "EVERSPACE 2",
-        total_pledged: 300231,
-        category_id: 6,
-        creatorId: 201,
-      }
     },
     users: {
       15: {
@@ -30,11 +34,6 @@
         backedProjectIds: [1, 3],
         createdProjectId: [2],        
       },
-      9: {
-        id: 9,
-        backedProjectIds: [2],
-        createdProjectId: [3],  
-      }
     },
     support: {
       10: {
