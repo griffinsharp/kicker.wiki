@@ -26,27 +26,27 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 ### Project Show
 * `/projects/:projectId`
-  * `ProjectShowContainer` (Project Show Page for Specific Project)
+  * `ProjectShowContainer` 
     * `ProjectShow`
 
 ### Project Create
 * `/projects/new`
   * `NewProjectFormContainer` 
-    * `NewProjectForm` (Create a new project)
+    * `NewProjectForm` 
 
 ### Project Edit
 * `/projects/:projectId/edit`
   * `EditProjectFormContainer` 
-    * `EditProjectForm` (Project Edit Page for Specific Project)
+    * `EditProjectForm` 
 
-### Pledge
+### Pledge (New Pledge for a Specific Project)
 * `/projects/:projectId/pledge` 
   * `PledgeFormContainer`
-    * `PledgeForm` (New Pledge Page for Specific Project)
+    * `PledgeForm` 
 
-### Category 
+### Category (All Projects Belonging to A Category)
 * `/category/:category_name`
-  * `CategoryIndexContainer` (Projects by Category)
+  * `CategoryIndexContainer` 
     * `CategoryIndex` 
       * `CategoryIndexItem` 
 
@@ -56,7 +56,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `ProjectIndex` (Project Index Page for All)
       * `ProjectIndexItem`
 
-### Search
+### Search 
 * `/search`
   * `ProjectIndexContainer`
     * `ProjectIndex` (Project Index Page for Search Result)
