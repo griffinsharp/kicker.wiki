@@ -8,40 +8,61 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
+### Home
 * `/`
   * `ProjectIndexContainer`
-    * `ProjectIndex` (Project Index Page)
+    * `ProjectIndex`
       * `ProjectIndexItem`
-* `/signin`
+
+### Log In
+* `/login`
   * `SessionFormContainer`
-  * `SessionForm` (Sign In Page)
+  * `SessionForm` (Log In Page)
+
+### Sign Up
 * `/signup`
   * `SessionFormContainer`
   * `SessionForm` (Sign Up Page)
+
+### Project Show
+* `/projects/:projectId`
+  * `ProjectShowContainer` (Project Show Page for Specific Project)
+    * `ProjectShow`
+
+### Project Create
 * `/projects/new`
   * `NewProjectFormContainer` 
     * `NewProjectForm` (Create a new project)
+
+### Project Edit
+* `/projects/:projectId/edit`
+  * `EditProjectFormContainer` 
+    * `EditProjectForm` (Project Edit Page for Specific Project)
+
+### Pledge
+* `/projects/:projectId/pledge` 
+  * `PledgeFormContainer`
+  * `PledgeForm` (New Pledge Page for Specific Project)
+
+### Category 
 * `/category/:category_name`
   * `CategoryIndexContainer` (Projects by Category)
     * `CategoryIndex` 
       * `CategoryIndexItem` 
+
+### Discover
 * `/discover`
   * `ProjectIndexContainer`
     * `ProjectIndex` (Project Index Page for All)
       * `ProjectIndexItem`
-* `/projects/:projectId`
-  * `ProjectShowContainer` (Project Show Page for Specific Project)
-    * `ProjectShow`
-* `/projects/:projectId/edit`
-  * `EditProjectFormContainer` 
-    * `EditProjectForm` (Project Edit Page for Specific Project)
-* `/projects/:projectId/pledge` 
-  * `PledgeFormContainer`
-  * `PledgeForm` (New Pledge Page for Specific Project)
+
+### Search
 * `/search`
   * `ProjectIndexContainer`
     * `ProjectIndex` (Project Index Page for Search Result)
       * `ProjectIndexItem`
+
+### User
 * `/profile/:userId`
   * `UserShowContainer`
     * `UserShow` (User Profile Show Page)
