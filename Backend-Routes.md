@@ -13,12 +13,11 @@
 ### `projects`
 * `GET /api/projects/:project_id` - returns a project page for a specific project
 * `POST /api/projects` - creates a project
-* `PATCH /api/projects/:project_id` - edits a project (Including rewards?)
+* `PATCH /api/projects/:project_id` - edits/updates a project 
 * `DELETE /api/projects/:project_id` - deletes a project
 ### `rewards`
-* `GET /api/projects/project_id/rewards` - returns all rewards for a project
-* `POST /api/projects/project_id/rewards` - creates a rewards for a project
-
+* `POST /api/rewards` - creates a rewards for a project
+* `DELETE /api/rewards/reward_id` - deletes a rewards for a project
 
 
 
