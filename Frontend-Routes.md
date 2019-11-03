@@ -9,33 +9,39 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
-  * `ProjectIndex` (Project Index Page)
-    * `ProjectIndexItem`
-* `/login`
+  * `ProjectIndexContainer`
+    * `ProjectIndex` (Project Index Page)
+      * `ProjectIndexItem`
+* `/signin`
+  * `SessionFormContainer`
   * `SessionForm` (Sign In Page)
 * `/signup`
+  * `SessionFormContainer`
   * `SessionForm` (Sign Up Page)
-* `/start`
-  * `ProjectForm` (Create a new project)
-* `/cat/:category_name`
-  * `CategoryShow` (Category Show Page by Category)
+* `/projects/new`
+  * `NewProjectFormContainer` 
+    * `NewProjectForm` (Create a new project)
+* `/category/:category_name`
+  * `CategoryIndexContainer` (Projects by Category)
+    * `CategoryIndex` 
+      * `CategoryIndexItem` 
 * `/discover`
-  * `ProjectIndex` (Project Index Page by All)
-    * `ProjectIndexItem`
+  * `ProjectIndexContainer`
+    * `ProjectIndex` (Project Index Page for All)
+      * `ProjectIndexItem`
 * `/projects/:projectId`
-  * `ProjectShow` (Project Show Page for Specific Project)
-  * `ProjectComponent`
-    * `ProjectSummaryComponent` (Pledge Amount, Video, Pledge Goal, etc.)
-    * `ProjectRewardsComponent` (Various Reward Tiers on Sidebar)
-    * `ProjectSectionComponent` (Campaign, FAQ, etc.)
+  * `ProjectShowContainer` (Project Show Page for Specific Project)
+    * `ProjectShow`
 * `/projects/:projectId/edit`
-  * `Project Form` (Project Edit Page for Specific Project)
-* `/projects/:projectId/pledge`
-  * `Pledge Form` (New Pledge Page for Specific Project)
+  * `EditProjectFormContainer` 
+    * `EditProjectForm` (Project Edit Page for Specific Project)
+* `/projects/:projectId/pledge` 
+  * `PledgeFormContainer`
+  * `PledgeForm` (New Pledge Page for Specific Project)
 * `/search`
-  * `ProjectIndex` (Project Index Page for Search Result)
-    * `ProjectIndexItem`
+  * `ProjectIndexContainer`
+    * `ProjectIndex` (Project Index Page for Search Result)
+      * `ProjectIndexItem`
 * `/profile/:userId`
-  * `User Show` (User Profile Show Page)
-* `/profile/:userId/edit`
-  * `User Edit` (User Profile Edit Page)
+  * `UserShowContainer`
+    * `UserShow` (User Profile Show Page)
