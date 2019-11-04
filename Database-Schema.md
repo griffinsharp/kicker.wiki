@@ -83,6 +83,7 @@
 | `amount`      | integer   | not null                       |
 | `title`       | string    | not null                       |
 | `desc`        | text      | not null                       |
+| `subdesc`     | text      |                                |
 | `delivery`    | string    | not null                       |
 | `shipping`    | string    |                                |
 | `num_backers` | string    | not null                       |
