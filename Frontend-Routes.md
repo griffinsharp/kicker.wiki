@@ -53,20 +53,22 @@ The following routes, defined in `App`, will render components between `NavBar` 
 ### Category (All Projects Belonging to A Category)
 * `/category/:category_name`
   * `CategoryIndexContainer` 
-    * `CategoryIndex` 
-      * `CategoryIndexItem` 
+    * `ProjectIndex` 
+      * `ProjectIndexItem`
+      * `FeaturedProject`
+      * `Banner`
 
 ### Discover
 * `/discover`
-  * `ProjectIndexContainer`
-    * `ProjectIndex` (Project Index Page for All)
-      * `ProjectIndexItem`
+  * `SearchProjectIndexContainer`
+    * `SearchProjectIndex` (Project Index Page for All)
+      * `SearchProjectIndexItem`
 
 ### Search 
 * `/search`
-  * `ProjectIndexContainer`
-    * `ProjectIndex` (Project Index Page for Search Result)
-      * `ProjectIndexItem`
+  * `SearchProjectIndexContainer`
+    * `SearchProjectIndex` (Project Index Page for Search Result)
+      * `SearchProjectIndexItem`
 
 ### User
 * `/profile/:userId`
