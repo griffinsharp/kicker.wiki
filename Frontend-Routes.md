@@ -13,6 +13,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProjectIndexContainer`
     * `ProjectIndex`
       * `ProjectIndexItem`
+      * `FeaturedProject`
+      * `Banner`
 
 ### Log In
 * `/login`
@@ -28,6 +30,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/projects/:projectId`
   * `ProjectShowContainer` 
     * `ProjectShow`
+      * `Video`
+      * `BackingInfo`
+      * `Campaign`
+      * `Pledge Options`
 
 ### Project Create
 * `/projects/new`
