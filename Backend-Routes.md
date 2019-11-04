@@ -1,23 +1,23 @@
 # Backend Routes
 ## HTML
-* `GET /` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root` - root
 ## API Endpoints
 ### `session`
 * `POST /api/session` - logs in
 * `DELETE /api/session` - logs out
 ### `users`
-* `GET /api/users/:user_id` - returns the user's profile
+* `GET /api/users/:user_id` - specific user's profile show page
 * `POST /api/users` - sign up
 ### `projects`
-* `GET /api/projects/:project_id` - returns a project page for a specific project
-* `POST /api/projects` - creates a project
-* `PATCH /api/projects/:project_id` - edits/updates a project 
-* `DELETE /api/projects/:project_id` - deletes a project
+* `GET /api/projects/:project_id` - specific project's show page
+* `POST /api/projects` - create project
+* `PATCH /api/projects/:project_id` - edits/update project 
+* `DELETE /api/projects/:project_id` - delete project
 ### `categories`
-* `GET /api/categories/:category_id` - returns all projects that belong to a category
+* `GET /api/categories/:category_id` - all projects from a specific category
 ### `rewards`
-* `POST /api/rewards` - creates a rewards for a project
-* `DELETE /api/rewards/reward_id` - deletes a rewards for a project
+* `POST /api/rewards` - creates a reward for a project
+* `DELETE /api/rewards/reward_id` - deletes a reward from a project
 
 
 
