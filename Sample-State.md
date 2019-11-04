@@ -40,6 +40,7 @@
         rewardId: 3,
         projectId: 47
       },
+    },
     categories: {
       1: {
         id: 1,
