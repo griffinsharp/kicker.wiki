@@ -29,17 +29,16 @@
          summer program for writing musical theater. Terry Rolapp spent the aughts in New York City racking up 
          degrees and passing time as a playwright, a composer, a graphic artist, a high school teacher, and a 
          professor of art criticism at NYU. ,
-        user_id: ,
-        category_id: 7,
-        creatorId: 13,
+        categoryId: 7,
+        userId: 13,
       },
     },
     backings: {
       10: {
         id: 10,
-        user_id: 4,
-        reward_id: 3,
-        project_id: 47
+        userId: 4,
+        rewardId: 3,
+        projectId: 47
       },
     categories: {
       1: {
@@ -49,24 +48,24 @@
     },
     rewards: {
       1: {
-        id: 2,
+        id: 1,
         amount: 1,
         desc: "Join the Prepd Community",
         subdesc: "Help us bring the prepd Skillet to life! You'll get exclusive updates on all of our progress."
         delivery: "Nov 2019",
         shipping: "Only United States",
         num_backers: 48,
-        project_id: 2,
+        projectId: 2,
       },
       2: {
-        id: 3,
-        amount: 1,
+        id: 2,
+        amount: 100,
         desc: "The Prepd Skillet - 10 inch",
         subdesc: "The ultimate cast-iron skillet in the perfect size for everyday use."
         delivery: "May 2020",
         shipping: "Only United States",
         num_backers: 123,
-        project_id: 2,
+        projectId: 2,
       },
     },
   },
