@@ -17,6 +17,36 @@
 * `has_many :backings (contributed to a project)`
 * `has_many :rewards through :backings (reward from contributing to a project)`
 
+# `Projects` 
+
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `title`         | string    | not null, indexed, unique      |
+| `sub_title`     | string    | not null                       |
+| `total_pledged` | integer   | not null                       |
+| `goal_amount`   | integer   | not null                       |
+| `num_backers`   | integer   | not null                       |
+| `days_left`     | integer   | not null                       |
+| `loved`         | boolean   |                                |
+| `location`      | string    | not null                       |
+| `campaign`      | text      | not null                       |
+| `about`         | text      | not null                       |
+| `category_id`   | integer   | not null, indexed, foreign key |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
+* `index on :title, unique: true`
+* `index on :category_id`
+* `index on :user_id`
+
+* `belongs_to :user (creator)`
+* `belongs_to :category`
+* `has_many :backings`
+* `has_many :rewards`
+* `has_many :backers (users) through backings`
+
 # `Backings`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -45,35 +75,6 @@
 * `index on category_name`
 
 * `has_many :projects`
-
-# `Projects` 
-| Column Name   | Data Type | Details                        |
-|---------------|-----------|--------------------------------|
-| `id`            | integer   | not null, primary key          |
-| `title`         | string    | not null, indexed, unique      |
-| `sub_title`     | string    | not null                       |
-| `total_pledged` | integer   | not null                       |
-| `goal_amount`   | integer   | not null                       |
-| `num_backers`   | integer   | not null                       |
-| `days_left`     | integer   | not null                       |
-| `loved`         | boolean   |                                |
-| `location`      | string    | not null                       |
-| `campaign`      | text      | not null                       |
-| `about`         | text      | not null                       |
-| `category_id`   | integer   | not null, indexed, foreign key |
-| `user_id`       | integer   | not null, indexed, foreign key |
-| `created_at`    | datetime  | not null                       |
-| `updated_at`    | datetime  | not null                       |
-
-* `index on :title, unique: true`
-* `index on :category_id`
-* `index on :user_id`
-
-* `belongs_to :user (creator)`
-* `belongs_to :category`
-* `has_many :backings`
-* `has_many :rewards`
-* `has_many :backers (users) through backings`
 
 # `Rewards`
 | Column Name | Data Type | Details                        |
