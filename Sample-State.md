@@ -1,6 +1,13 @@
 ```javascript
 {
   entities: {
+    users: {
+      15: {
+        id: 15,
+        username: "Thomasshelby",
+        email: "tommy@peaky.com"
+      },
+    },
     projects: {
       1: {
         id: 1,
@@ -27,63 +34,51 @@
         creatorId: 13,
       },
     },
-    users: {
-      15: {
-        id: 15,
-        username: "thomas_shelby",
-        backedProjectIds: [1, 3],
-        createdProjectId: [2],        
-      },
-    },
-    support: {
+    backings: {
       10: {
-        
-      },
-      11: {
-        
-      },
-      12: {
-        
+        id: 10,
+        user_id: 4,
+        reward_id: 3,
+        project_id: 47
       },
       categories: {
       1: {
         id: 1,
         category_name: "Arts",
       },
-      2: {
-        id: 2,
-        category_name: "Comics & Illustration",
-      },
-      3: {
-        id: 2,
-        category_name: "Design & Tech",
-      }
     },
     rewards: {
       1: {
-        id: 1,
-        amount: ,
-        project_id: 11,
+        id: 2,
+        amount: 1,
+        desc: "Join the Prepd Community",
+        subdesc: "Help us bring the prepd Skillet to life! You'll get exclusive updates on all of our progress."
+        delivery: "Nov 2019",
+        shipping: "Only United States",
+        num_backers: 48,
+        project_id: 2,
       },
       2: {
-        id: 2,
-        amount: ,
-        project_id: 11,
+        id: 3,
+        amount: 1,
+        desc: "The Prepd Skillet - 10 inch",
+        subdesc: "The ultimate cast-iron skillet in the perfect size for everyday use."
+        delivery: "May 2020",
+        shipping: "Only United States",
+        num_backers: 123,
+        project_id: 2,
       },
-      3: {
-        id: 1,
-        amount: ,
-        project_id: 11,,
-      },
-    }
+    },
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect username/password combination"], 
+    signup: ["The password you entered is not long enough."]
+    newProjectForm: ["Your project must have a name."],
+    editProjectForm: ["Field cannot be left blank."],
     pledgeForm: ["Pledge amount must be greater than zero."],
-    projectForm: ["A name is required for your project."],
   },
   session: { currentUserId: 25 }
 }
