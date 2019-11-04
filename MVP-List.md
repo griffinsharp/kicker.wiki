@@ -1,4 +1,5 @@
 # MVP List
+Kicker, a KickStarter clone, is a crowdfunding application that allows users to collectively help get innovative projects and products to the market. If the project receives full funding by the end of its campaign, project backers receive a tiered reward contingent on the amount they pledged.
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login.
 * Users can sign up, sign in, log out
