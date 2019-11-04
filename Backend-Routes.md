@@ -1,6 +1,6 @@
 # Backend Routes
 ## HTML
-* `GET /` `StaticPagesController#root` - root
+* `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `session`
 * `POST /api/session` - logs in
