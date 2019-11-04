@@ -1,4 +1,4 @@
-# `Users`      
+# `users`      
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -17,8 +17,7 @@
 * `has_many :backings (contributed to a project)`
 * `has_many :rewards through :backings (reward from contributing to a project)`
 
-# `Projects` 
-
+# `projects` 
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
@@ -47,7 +46,7 @@
 * `has_many :rewards`
 * `has_many :backers (users) through backings`
 
-# `Backings`
+# `backings`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -66,7 +65,7 @@
 * `belongs_to :rewards`
 * `has_one project through rewards (project_id in rewards)`
 
-# `Categories` 
+# `categories` 
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -76,7 +75,7 @@
 
 * `has_many :projects`
 
-# `Rewards`
+# `rewards`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
