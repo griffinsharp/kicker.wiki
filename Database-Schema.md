@@ -81,7 +81,6 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `amount`      | integer   | not null                       |
-| `title`       | string    | not null                       |
 | `desc`        | text      | not null                       |
 | `subdesc`     | text      |                                |
 | `delivery`    | string    | not null                       |
