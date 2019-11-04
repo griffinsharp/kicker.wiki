@@ -86,7 +86,7 @@
 | `subdesc`     | text      |                                |
 | `delivery`    | string    | not null                       |
 | `shipping`    | string    |                                |
-| `num_backers` | string    | not null                       |
+| `num_backers` | integer   | not null                       |
 | `project_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
