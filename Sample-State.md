@@ -41,7 +41,7 @@
         reward_id: 3,
         project_id: 47
       },
-      categories: {
+    categories: {
       1: {
         id: 1,
         category_name: "Arts",
