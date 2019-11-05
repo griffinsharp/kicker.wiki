@@ -10,21 +10,21 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 ### Home
 * `/`
-  * `ProjectIndexContainer`
-    * `ProjectIndex`
-      * `ProjectIndexItem`
-      * `FeaturedProject`
-      * `Banner`
+  * `HomeContainer`
+    * `Home`
+      * `ProjectIndexContainer`
+        * `ProjectIndex`
+          * `ProjectIndexItem`
 
 ### Log In
 * `/login`
   * `SessionFormContainer`
-  * `SessionForm` (Log In Page)
+    * `SessionForm` (Log In Page)
 
 ### Sign Up
 * `/signup`
   * `SessionFormContainer`
-  * `SessionForm` (Sign Up Page)
+    * `SessionForm` (Sign Up Page)
 
 ### Project Show
 * `/projects/:projectId`
@@ -52,23 +52,26 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 ### Category (All Projects Belonging to A Category)
 * `/category/:category_name`
-  * `CategoryIndexContainer` 
-    * `ProjectIndex` 
-      * `ProjectIndexItem`
-      * `FeaturedProject`
-      * `Banner`
+  * `HomeContainer`
+    * `Home`
+      * `ProjectIndexContainer`
+        * `ProjectIndex`
+          * `ProjectIndexItem`
+      * `CategoryBanner`
 
 ### Discover
 * `/discover`
-  * `SearchProjectIndexContainer`
-    * `SearchProjectIndex` (Project Index Page for All)
-      * `SearchProjectIndexItem`
+  * `DiscoverIndexContainer`
+    * `DiscoverIndex`
+      * `ProjectIndexContainer`
+        * `ProjectIndex` (Project Index Page for All)
+          * `ProjectIndexItem`
+      * `FilterForm` (Filter Discover results)
 
 ### Search 
 * `/search`
-  * `SearchProjectIndexContainer`
-    * `SearchProjectIndex` (Project Index Page for Search Result)
-      * `SearchProjectIndexItem`
+  * `SearchBarContainer`
+    * `SearchBar` (Search Bar drop down)
 
 ### User
 * `/profile/:userId`
