@@ -9,6 +9,7 @@
 * `GET /api/users/:user_id` - specific user's profile show page
 * `POST /api/users` - sign up
 ### `projects`
+* `GET /api/projects` - project index
 * `GET /api/projects/:project_id` - specific project's show page
 * `POST /api/projects` - create project
 * `PATCH /api/projects/:project_id` - edits/update project 
