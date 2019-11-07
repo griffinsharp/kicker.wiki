@@ -15,6 +15,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
       * `ProjectIndexContainer`
         * `ProjectIndex`
           * `ProjectIndexItem`
+      * `CategoryBar`
 
 ### Log In
 * `/login`
@@ -57,7 +58,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
       * `ProjectIndexContainer`
         * `ProjectIndex`
           * `ProjectIndexItem`
-      * `CategoryBanner`
+      * `CategoryBar`
 
 ### Discover
 * `/discover`
