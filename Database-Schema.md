@@ -63,7 +63,7 @@
 
 * belongs_to `:user` (backer)
 * belongs_to `:reward`
-* has_one `:project` through `:rewards` (project_id in rewards)
+* has_one `:project` through `:reward` (project_id in rewards)
 
 # `categories` 
 | Column Name   | Data Type | Details               |
