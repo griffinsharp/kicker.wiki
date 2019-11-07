@@ -62,7 +62,7 @@
 * indexed on `[user_id, reward_id], unique: true` (one reward linked to user that backed a project)
 
 * belongs_to `:user` (backer)
-* belongs_to `:rewards`
+* belongs_to `:reward`
 * has_one `:project` through `:rewards` (project_id in rewards)
 
 # `categories` 
