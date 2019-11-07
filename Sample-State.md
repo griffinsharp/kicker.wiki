@@ -69,11 +69,11 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination."], 
-    signup: ["The password you entered is not long enough."]
+    session: ["The email address and password you entered do not match."], 
     newProjectForm: ["Your project must have a name."],
     editProjectForm: ["Field cannot be left blank."],
     pledgeForm: ["Pledge amount must be greater than zero."],
+    
   },
   session: { id: 72 }
 }
