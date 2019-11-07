@@ -75,6 +75,6 @@
     editProjectForm: ["Field cannot be left blank."],
     pledgeForm: ["Pledge amount must be greater than zero."],
   },
-  session: { currentUserId: 72 }
+  session: { id: 72 }
 }
 ```
