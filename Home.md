@@ -2,7 +2,7 @@ Welcome to the Kicker wiki!
 
 # Kicker Design Documents
 
-Kicker Live
+[Kicker Live](https://kicker-app.herokuapp.com/#/)
 
 * [MVP List](https://github.com/griffinsharp/FSP/wiki/MVP-List)
 * [Schema](https://github.com/griffinsharp/FSP/wiki/Database-Schema)
