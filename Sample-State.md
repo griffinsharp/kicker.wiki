@@ -53,16 +53,6 @@
         numBackers: 48,
         projectId: 2,
       },
-      2: {
-        id: 2,
-        amount: 100,
-        desc: "The Prepd Skillet - 10 inch",
-        subdesc: "The ultimate cast-iron skillet in the perfect size for everyday use."
-        delivery: "May 2020",
-        shipping: "Only United States",
-        numBackers: 123,
-        projectId: 2,
-      },
     },
   },
   ui: {
